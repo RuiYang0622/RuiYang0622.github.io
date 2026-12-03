@@ -1,29 +1,16 @@
-# Rui Yang — Portfolio Website
+# Rui Yang — Portfolio
 
-A responsive, no-build portfolio for GitHub Pages. The visual direction is a
-minimal editorial layout adapted for business and financial analytics.
+[View the portfolio](https://ruiyang0622.github.io/)
 
-## Files
+My portfolio brings together my finance background and applied analytics work at McGill. It includes my background, three internships, selected projects, and technical skills.
 
-- `index.html` — website content and section structure
-- `styles.css` — layout, colors, typography, and responsive styles
-- `script.js` — mobile navigation and photo fallback
-- `assets/profile-placeholder.svg` — replace with your professional photo
+## Featured projects
 
-The existing Python environment files are retained for the course setup and are
-not required to display the website.
+- [Bank Marketing](projects/bank-marketing-ml.md) examines how well a model can rank prospective term-deposit subscribers using information available before a call.
+- [ALDO Retail GenAI Hackathon](projects/aldo-retail-genai.md) describes our second-place team proposal for converting returns into exchanges and the assumptions behind its projected impact.
 
-## Personalize before final submission
+## Site structure
 
-1. Add a professional portrait to `assets/`, then change the image path near
-   the About section of `index.html` (JPG recommended).
-2. Replace the LinkedIn `#` and placeholder email near the bottom of
-   `index.html`.
-3. Replace each project placeholder with your own title, description, tools,
-   image, and project link as work becomes available.
-4. Review the education and experience wording for exact dates and titles.
+`index.html` contains the portfolio. `styles.css` controls the responsive layout, `script.js` supports navigation, and `assets/` holds site images. Project summaries are in `projects/`.
 
-## Publish
-
-Commit these files to the `main` branch of `RuiYang0622.github.io`. GitHub Pages
-will serve the site at <https://RuiYang0622.github.io>.
+GitHub Pages serves the site from `main`. The portfolio requires no local build or Python environment.
