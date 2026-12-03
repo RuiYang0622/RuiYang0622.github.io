@@ -81,6 +81,20 @@ button { font: inherit; }
 .visual-metric { z-index: 1; display: flex; justify-content: space-between; align-items: end; gap: 2rem; }
 .visual-metric small { color: #a9a9a4; }
 .visual-metric strong { max-width: 13rem; font-size: 1.55rem; line-height: 1.05; font-weight: 500; text-align: right; }
+.project-link { display: inline-flex; align-items: center; gap: .45rem; margin: -.9rem 0 2.4rem; color: var(--accent); font-size: .82rem; font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: .25rem; }
+.project-link span { transition: transform 180ms ease; }
+.project-link:hover span,.project-link:focus-visible span { transform: translate(.2rem,-.2rem); }
+.project-metric { margin: 0; min-width: 0; background: #172139; min-height: 435px; }
+.project-metric .visual-label { color: #c8d4e6; position: relative; z-index: 1; }
+.metric-stack { display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+.metric-value { font-size: clamp(3.5rem,6.5vw,7rem); letter-spacing: -.075em; line-height: 1; font-weight: 500; }
+.metric-caption { color: #becae0; font-size: .72rem; letter-spacing: .12em; margin-top: .65rem; }
+.metric-rule { height: 1px; width: min(100%,28rem); background: #5c6880; margin: 2rem 0 1.25rem; }
+.metric-secondary { color: #eef1f8; font-size: 1rem; }
+.project-metric .visual-metric { border-top: 1px solid #5c6880; padding-top: 1.3rem; }
+.project-metric .visual-metric small { color: #b7c3d8; max-width: 12rem; }
+.project-metric .visual-metric strong { font-size: 1.25rem; max-width: 16rem; }
+.project-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .chart-line { align-self: center; height: 150px; background: linear-gradient(145deg, transparent 48%, #d9d9d1 49%, #d9d9d1 50%, transparent 51%); border-bottom: 1px solid #4a4a48; position: relative; }
 .chart-line::before, .chart-line::after { content: ""; position: absolute; border: 1px solid #efefe9; border-radius: 50%; width: 11px; height: 11px; background: #141414; }
 .chart-line::before { left: 22%; bottom: 28%; }
@@ -162,6 +176,9 @@ button { font: inherit; }
   .project-row { padding-block: 3.5rem; gap: 2.5rem; }
   .project-copy { min-height: 320px; }
   .project-visual { min-height: 330px; padding: 1.25rem; }
+  .project-metric { min-height: 385px; }
+  .project-metric .visual-metric strong { max-width: 100%; }
+  .project-link { margin-bottom: 2rem; }
   .project-image { padding: 0; }
   .project-image img { min-height: 0; }
   .visual-metric { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
